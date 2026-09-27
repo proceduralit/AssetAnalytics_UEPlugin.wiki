@@ -1,0 +1,1 @@
+[Mesh Analytics document](https://github.com/proceduralit/AssetAnalytics_UEPlugin/wiki/Mesh-Analytics)
