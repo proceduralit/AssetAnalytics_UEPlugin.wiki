@@ -14,6 +14,12 @@ The report can help you find assets with high triangle counts, missing or excess
 2. Select **Plugins > Asset Analytics**.
 3. Add one or more project content folders to **Search Folders**.
 4. Choose whether to include Static Meshes, Skeletal Meshes, or both, and enable the columns you want to collect.
+
+   > [!WARNING]
+   > Unreal Editor cannot always unload assets reliably after analysis. To limit memory usage, analyse smaller folders and avoid processing too many memory-heavy assets in one report when options marked **Needs Asset Loading** are enabled.
+
+   ![](https://raw.githubusercontent.com/proceduralit/AssetAnalytics_UEPlugin/main/Wiki/MeshAnalytics_Settings.jpg)
+
 5. Open the report command for your Unreal Engine version:
    - **Unreal Engine 4.27:** **Window > Asset Analytics > Generate Mesh Analytics Report**
    - **Unreal Engine 5.x:** **Tools > Audit > Generate Mesh Analytics Report**
