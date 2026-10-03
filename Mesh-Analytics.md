@@ -26,17 +26,9 @@ The report can help you find assets with high triangle counts, missing or excess
 6. Wait for the progress notification to finish. You can cancel the scan from the notification if necessary.
 7. The completed interactive report opens automatically in your default browser.
 
-The generated CSV is also available at:
-
-```text
-<Project>/Saved/AssetAnalytics/MeshAnalytics.csv
-```
-
-The standalone HTML report is included in the installed plugin directory at:
-
-```text
-<AssetAnalytics Plugin>/Report/index.html
-```
+The generated CSV and standalone HTML report are also available at:
+   - **[Project]/Saved/AssetAnalytics/MeshAnalytics.csv**
+   - **[AssetAnalytics Plugin]/Report/index.html**
 
 To open a generated report manually, open `index.html` in a modern browser and drag `MeshAnalytics.csv` onto the page. You can also use **Choose CSV** to select the file.
 
