@@ -13,18 +13,22 @@ The report can help you find assets with high triangle counts, missing or excess
 1. In Unreal Editor, open **Edit > Editor Preferences**.
 2. Select **Plugins > Asset Analytics**.
 3. Add one or more project content folders to **Search Folders**.
-4. Choose whether to include Static Meshes, Skeletal Meshes, or both, and enable the columns you want to collect.
-
+   
    > [!WARNING]
    > Unreal Editor cannot always unload assets reliably after analysis. To limit memory usage, analyse smaller folders and avoid processing too many memory-heavy assets in one report when options marked **Needs Asset Loading** are enabled.
 
+   ![](https://raw.githubusercontent.com/proceduralit/AssetAnalytics_UEPlugin/main/Wiki/MeshAnalytics_SettingsFolders.jpg)
+
+4. Set **Assets Per Tick** to control how many mesh assets are processed before newly loaded assets and their dependencies are unloaded. Lower values reduce peak memory usage, while higher values can finish the report faster. The default is **50**.
+5. Choose whether to include Static Meshes, Skeletal Meshes, or both, and enable the columns you want to collect.
+
    ![](https://raw.githubusercontent.com/proceduralit/AssetAnalytics_UEPlugin/main/Wiki/MeshAnalytics_Settings.jpg)
 
-5. Open the report command for your Unreal Engine version:
+6. Open the report command for your Unreal Engine version:
    - **Unreal Engine 4.27:** **Window > Asset Analytics > Generate Mesh Analytics Report**
    - **Unreal Engine 5.x:** **Tools > Audit > Generate Mesh Analytics Report**
-6. Wait for the progress notification to finish. You can cancel the scan from the notification if necessary.
-7. The completed interactive report opens automatically in your default browser.
+7. Wait for the progress notification to finish. You can cancel the scan from the notification if necessary.
+8. The completed interactive report opens automatically in your default browser.
 
 The generated CSV and standalone HTML report are also available at:
    - **[Project]/Saved/AssetAnalytics/MeshAnalytics.csv**
